@@ -1,0 +1,33 @@
+body {
+    background-color: white;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+p, h2 {
+    color: #FD98FB;
+    text-align: center;
+}
+
+ul {
+    color: #FD98FB;
+    background-color: #D6FF6B;
+    width: fit-content;
+}
+
+h1 {
+    border: 5px solid #5988FF;
+    border-radius: 50px;
+    padding-left: 10%;
+    padding-right: 10%;
+    padding-bottom: 0px;
+    margin-bottom: 0px;
+    width: fit-content;
+    align-self: center;
+    background-color: #5988FF;
+}
+
+div{
+    width: auto;
+    display: flex;
+    justify-content: center;
+}
