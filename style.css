@@ -1,12 +1,40 @@
+@keyframes color-change {
+    0% {
+            color: blue;
+            border-radius: 50px;
+          }
+
+          50% {
+            color: red;
+            border-radius: 0px;
+          }
+
+          100% {
+            color: blue;
+            border-radius: 50px;
+          }
+        }
+
+        h1 {
+          animation: color-change 3s infinite;
+        }
+
 body {
     background-color: white;
     font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 p, h2 {
-    color: #FD98FB;
+    color: black;
     text-align: center;
+    transition: all 1s;
 }
+
+h2:hover { 
+    color: red;
+    font-size: 30px;
+    transition: all 1s;
+} 
 
 ul {
     color: #FD98FB;
