@@ -1,11 +1,11 @@
-from flask import Flask
+from flask import Flask, render_template
 from random import choice
 
 app = Flask(__name__)
 
 @app.route("/")
 def main_site():
-    return "<p>Witaj na mojej stronie! Podstrona z losowymi faktami: <a href='/losowy_fakt'>link</a></p>"
+    return render_template("index.html")
 
 @app.route("/losowy_fakt")
 def rand_fact():
@@ -24,6 +24,6 @@ Według badania z 2019 r. ponad 60% osób odpowiada na wiadomości służbowe na
 
     random_fact = choice(facts)
 
-    return f"<p>Losowy fakt: {random_fact}\n<a href='/'>Powrót</a><p>"
+    return render_template("facts.html", fact = random_fact)
 
 app.run(debug=True)
